@@ -75,3 +75,13 @@ Based on the sample dataset:
 
 ## Project Status
 Phase 1: MySQL database design and retail business analytics completed.
+## Project Screenshots
+
+### Database Tables
+![Orders Table](orders_table.PNG)
+
+### INNER JOIN Results
+![INNER JOIN](inner_join.PNG)
+
+### Total Revenue
+![Total Revenue](total_revenue.PNG)
